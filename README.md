@@ -1,83 +1,118 @@
-📊 Tableau Project – Student Performance Analysis
-📌 Overview
+# 📊 Student Performance Analysis (Tableau)
 
-This project explores student performance using interactive dashboards built in Tableau.
-The main goal is to understand what factors influence academic success, including demographics, behavior, and socioeconomic variables.
+## 📌 Overview
 
-🎯 Objectives
-Analyze student performance across multiple dimensions
-Identify key factors affecting academic success
-Compare performance by gender, ethnicity, and parental education
-Evaluate the impact of habits such as self-study and test preparation
-🛠 Tools & Technologies
-Tableau
-Excel / CSV Dataset
-📂 Dataset
+This project presents an interactive analysis of student performance using Tableau dashboards.
+The goal is to identify key factors that influence academic success.
 
-The dataset contains student-related information including:
+---
 
-Gender
-Ethnicity
-Parental education level
-Test preparation course
-Lunch type (proxy for socioeconomic status)
-Attendance
-Self-study hours
-Scores (Math, Reading, Writing)
-📸 Dashboard Preview
+## 🎯 Objectives
+
+* Analyze student performance data
+* Identify trends and patterns
+* Compare results across different groups
+* Provide clear and interactive insights
+
+---
+
+## 🛠 Tools & Technologies
+
+* Tableau
+* Excel / CSV
+
+---
+
+## 📂 Dataset
+
+The dataset includes:
+
+* Gender
+* Ethnicity
+* Parental education
+* Test preparation course
+* Lunch type
+* Attendance
+* Self-study hours
+* Math, Reading, Writing scores
 
 
+## 🔗 Live Dashboard
 
-
-🔗 Live Dashboard
-
-👉 View on Tableau Public:
+👉 [View on Tableau Public]
 https://public.tableau.com/app/profile/rahman.mammadov3271/viz/FinalProjectEduRahman/Whoareourstudents
 https://public.tableau.com/app/profile/rahman.mammadov3271/viz/FinalProjectEduRahman/Whatinfluencesacademicsuccess?publish=yes
 https://public.tableau.com/app/profile/rahman.mammadov3271/viz/FinalProjectEduRahman/Dohabitsreallymatter?publish=yes
 
-📊 Dashboards Included
-1. Student Demographics
-Gender distribution
-Student count
-Ethnicity breakdown
-2. Academic Influences
-Average scores by gender
-Parental education impact
-Socioeconomic status vs performance
-3. Behavior & Patterns
-Self-study hours vs average score
-Attendance vs performance
-Class participation impact
-4. Advanced Insights
-Top 15 students by average score
-High vs low performers comparison
-Subject ranking by ethnicity
-📈 Key Insights
-Students who completed test preparation courses perform significantly better
-Higher parental education level is associated with higher student scores
-Self-study hours show a positive correlation with performance
-Attendance and class participation strongly impact academic outcomes
-Socioeconomic factors (e.g., lunch type) influence performance levels
-📁 Project Structure
-📁 tableau-project
- ┣ 📄 README.md
- ┣ 📄 Final Project Edu Rahman.twbx
- ┣ 📁 images
- ┃ ┗ 📄 dashboard.png
-🚀 How to Use
-Download the .twbx file
-Open it using Tableau
-Explore dashboards and filters interactively
-👤 Author
-Name: Rahman
-LinkedIn: https://www.linkedin.com/in/mammadovrahman/
-⭐ Notes
 
-This project demonstrates practical skills in:
+---
 
-Data visualization
-Exploratory data analysis
-Insight generation using Tableau
+## 📊 Dashboards
 
-It is part of my data analytics / data science portfolio.
+### 1. Student Demographics
+
+* Gender distribution
+* Ethnicity breakdown
+* Student count
+
+### 2. Academic Influences
+
+* Scores by gender
+* Parental education impact
+* Socioeconomic factors
+
+### 3. Behavior & Patterns
+
+* Study hours vs performance
+* Attendance impact
+* Participation analysis
+
+### 4. Advanced Insights
+
+* Top 15 students
+* High vs low performers
+* Score comparisons
+
+---
+
+## 📈 Key Insights
+
+* Test preparation improves performance
+* Higher parental education correlates with better scores
+* More study hours → higher results
+* Attendance strongly affects success
+* Socioeconomic factors play a role
+
+---
+
+## 📁 Project Structure
+
+```
+tableau-project/
+│
+├── README.md
+├── Final Project Edu Rahman.twbx
+├── images/
+│   └── dashboard.png
+```
+
+---
+
+## 🚀 How to Use
+
+1. Download the `.twbx` file
+2. Open in Tableau
+3. Explore dashboards
+
+---
+
+## 👤 Author
+
+* Name: Rahman
+* LinkedIn: https://www.linkedin.com/in/mammadovrahman/
+
+---
+
+## ⭐ Notes
+
+This project is part of my data analytics portfolio and demonstrates practical Tableau skills.
